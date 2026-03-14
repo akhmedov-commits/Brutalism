@@ -315,4 +315,10 @@
   .footer__list {
     padding: 20px;
   }
+
+  .contacts{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
 }
